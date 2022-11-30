@@ -76,4 +76,4 @@ If not, remember that this file is optional. The SDK can be used without it.
 
 [`get_plugin_data()`]: https://developer.wordpress.org/reference/functions/get_plugin_data/
 [Mantle]: https://github.com/rebelcode/mantle
-[Plugin Module]: plugin_module.md
+[Plugin Module]: The-Plugin-Module
