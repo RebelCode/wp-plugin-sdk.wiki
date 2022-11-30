@@ -28,7 +28,7 @@ $menu = new AdminMenu(
 );
 ```
 
-Refer to the [Admin Page](admin_pages.md) documentation for more information on how to create an `AdminPage` instance.
+Refer to the [Admin Pages] documentation for more information on how to create an `AdminPage` instance.
 
 ## Adding submenu items
 
@@ -178,3 +178,5 @@ class MyModule extends Module
     }
 }
 ```
+
+[Admin Pages]: Admin-Pages
