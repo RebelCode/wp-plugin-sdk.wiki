@@ -97,3 +97,8 @@ function myPlugin() {
 // Run the plugin.
 myPlugin()->run();
 ```
+
+## Next Steps
+
+* [Modules](Modules)
+* [Plugin JSON File](Plugin JSON File)
