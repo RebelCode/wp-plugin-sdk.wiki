@@ -1,7 +1,7 @@
 The `plugin.json` file is an optional JSON file in the root directory of the plugin that contains the plugin's metadata.
 If omitted, the plugin's metadata will be parsed from the plugin's header in the main file.
 
-This file is mostly used by the built-in `PluginModule`. Refer to the [Plugin Module](plugin_module.md) documentation
+This file is mostly used by the built-in `PluginModule`. Refer to the [Plugin Module] documentation
 to see how it is used.
 
 ## Purpose
