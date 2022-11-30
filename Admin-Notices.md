@@ -74,7 +74,7 @@ $option = new Option(Option::BOOL, 'my_notice_dismissed', false);
 $notice = new Notice(Notice::INFO, 'my-notice', 'Hello, world!', true, $option);
 ```
 
-Refer to the documentation on [Options](options.md) for more information.
+Refer to the documentation on [Options] for more information.
 
 Dismissible notices require a script to be loaded in the browser. This script will send an async request to the server
 to update the notice's option when the user dismisses the notice. This script can be enqueued using the `NoticeManager`.
@@ -181,3 +181,5 @@ class MyModule extends Module
 ```
 
 The notices in this array service will be automatically added to the `wp/notices/manager` service.
+
+[Options]: Options
