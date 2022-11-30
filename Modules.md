@@ -340,8 +340,8 @@ the reason why we chose the `/` path-like delimiter by default.
 
 The SDK automatically adds the following modules to your plugin:
 
-* [The Plugin Module](plugin_module.md)
-* [The WordPress Module](wp_module.md)
+* [The Plugin Module](The-Plugin-Module)
+* [The WordPress Module](The-WordPress-Module)
 
 These modules add useful functionality that is common to most plugins, and integrate parts of WordPress into the module
 system.
