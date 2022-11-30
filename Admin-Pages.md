@@ -1,5 +1,5 @@
 Admin pages refer to the content that is rendered to a logged-in user in the WordPress admin content area. Pages are
-typically associated with [Admin Menus](admin_menus.md).
+typically associated with [Admin Menus].
 
 ## Creating a page
 
@@ -47,7 +47,7 @@ new AdminMenu($page, /* ... */);
 AdminSubMenu::forPage($page, /* ... */);
 ```
 
-Refer to the documentation for [Admin Menus](admin_menus.md) for more information.
+Refer to the documentation for [Admin Menus] for more information.
 
 ### Services
 
@@ -76,3 +76,5 @@ class MyModule extends Module
 
 **Note**: The factory method takes the similar arguments as the constructor, except for the render function, which
 should be the key of the render function service.
+
+[Admin Menus]: Admin-Menus
