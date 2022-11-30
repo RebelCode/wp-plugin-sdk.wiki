@@ -14,7 +14,7 @@ The plugin module provides the following services that relate to paths:
 
 The plugin module provides the following services that relate to metadata:
 
-* `plugin/meta` - a [`PluginMeta`] object containing all the plugin's metadata.
+* `plugin/meta` - a `PluginMeta` object containing all the plugin's metadata.
 * `plugin/slug` - the plugin's slug.
 * `plugin/version` - the plugin's version.
 * `plugin/code` - the plugin's ID-like abbreviated code name.
@@ -73,6 +73,4 @@ the `register_deactivation_hook()` function.
 
 [`get_plugin_data()`]: https://developer.wordpress.org/reference/functions/get_plugin_data/
 [plugin activation]: https://developer.wordpress.org/reference/functions/register_activation_hook/#process-flow
-[`plugin.json`]: plugin_json.md
-[`PluginMeta`]: ../src/Meta/PluginMeta.php
-[`AuthorMeta`]: ../src/Meta/AuthorMeta.php
+[`plugin.json`]: Plugin-JSON-File
