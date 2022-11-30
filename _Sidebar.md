@@ -1,4 +1,4 @@
-* [Getting Started](./Getting-Started)
+* [Getting Started](./Home)
 * [Modules](./Modules)
   * [The Plugin Module](./The-Plugin-Module)
   * [The WordPress Module](./The-WordPress-Module)
