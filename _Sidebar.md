@@ -1,7 +1,3 @@
-## [Home](./)
-
-**Module System**
-
 * [Getting Started](./Getting-Started)
 * [Modules](./Modules)
   * [The Plugin Module](./The-Plugin-Module)
